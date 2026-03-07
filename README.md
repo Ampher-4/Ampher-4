@@ -9,6 +9,7 @@ I appreciate excellent game/film concept design, also researching architectural 
 I witnessed the golden age of console games in the 2000s and the leapfrog development of 3A game visuals over the past decade. Moved by expressiveness and creativity of those works, I strengthened my determination to delve into game industry. In my spare time, I create game demos for technical reserve and concept verification
 
 
+My [blog site](https://ampher-4.github.io/SenseBoard/) is currently under construction, drop by if you are interested.
 
 I am frendly! Please interact with me 🥰🤗
 
